@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="146" viewBox="0 0 1000 146" role="img" aria-labelledby="stats">
+  <title id="stats">TryHackMe top 3% worldwide, 110+ security labs, 7 years in the NCC, 10+ instruments</title>
+  <defs>
+    <linearGradient id="sky" x2="1" y2=".25">
+      <stop stop-color="#0c1530"/><stop offset=".53" stop-color="#162e49"/><stop offset="1" stop-color="#191b3d"/>
+    </linearGradient>
+    <path id="wave" d="M0 119h75l9-5 8 10 8-20 9 30 10-22 9 7h160l8-6 7 12 8-18 8 23 8-11h235l12-7 9 12 11-18 9 23 8-10h214l8-8 9 15 9-22 8 29 9-19 10 5h122"/>
+    <style>
+      .pulse { animation: trace 8s linear infinite }
+      @keyframes trace { to { stroke-dashoffset:-1220 } }
+      @media (prefers-reduced-motion:reduce) { .pulse { animation:none } }
+    </style>
+  </defs>
+  <rect width="1000" height="146" rx="18" fill="url(#sky)"/>
+  <path d="M250 28v60m250-60v60m250-60v60" stroke="#45617a"/>
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+    <g font-size="43" font-weight="700" fill="#f7fcff">
+      <text x="125" y="58">Top 3%</text><text x="375" y="58">110+</text>
+      <text x="625" y="58">7 years</text><text x="875" y="58">10+</text>
+    </g>
+    <g font-size="19" fill="#99efdf">
+      <text x="125" y="88">TryHackMe global</text><text x="375" y="88">Security labs</text>
+      <text x="625" y="88">National Cadet Corps</text><text x="875" y="88">Instruments</text>
+    </g>
+  </g>
+  <g fill="none" stroke-linejoin="round">
+    <use href="#wave" stroke="#426178" stroke-width="2"/>
+    <use href="#wave" class="pulse" stroke="#82ffde" stroke-width="3" stroke-dasharray="80 225"/>
+  </g>
+</svg>
