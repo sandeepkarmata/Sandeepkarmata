@@ -1,68 +1,46 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="120">
-  <style>
-    @keyframes borderPulse {
-      0%, 100% { stroke: #4C566A; }
-      50% { stroke: #88C0D0; opacity: 0.8; }
-    }
-    @keyframes textGlow {
-      0%, 100% { fill: #ECEFF4; text-shadow: 0 0 0px rgba(136, 192, 208, 0); }
-      50% { fill: #ECEFF4; text-shadow: 0 0 8px rgba(136, 192, 208, 0.6); }
-    }
-    @keyframes lineSweep {
-      0%, 100% { x1: 320; x2: 480; stroke: #88C0D0; }
-      50% { x1: 260; x2: 540; stroke: #81A1C1; }
-    }
-    .border { animation: borderPulse 8s infinite ease-in-out; }
-    .title { animation: textGlow 10s infinite ease-in-out; }
-    .divider { animation: lineSweep 6s infinite ease-in-out; }
-  </style>
-
-  <!-- Solid Nord Dark Background -->
-  <rect width="800" height="120" rx="6" fill="#2E3440"/>
-  
-  <!-- Outer clean border -->
-  <rect class="border" x="10" y="10" width="780" height="100" rx="4" fill="none" stroke="#4C566A" stroke-width="1"/>
-  
-  <!-- Name -->
-  <text class="title" x="400" y="52" text-anchor="middle" dominant-baseline="middle"
-        font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
-        font-size="36" font-weight="700" fill="#ECEFF4" letter-spacing="4">
-    SANDEEP KARMATA
-  </text>
-  
-  <!-- Icy divider line -->
-  <line class="divider" x1="320" y1="72" x2="480" y2="72" stroke="#88C0D0" stroke-width="1.5"/>
-  
-  <!-- Rotating Subtitles (Slide Up Fade Effect) -->
-  <text x="400" y="102" text-anchor="middle" dominant-baseline="middle"
-        font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
-        font-size="12" font-weight="600" fill="#81A1C1" letter-spacing="3" opacity="0">
-    CYBERSECURITY ENGINEER
-    <animate attributeName="opacity" values="0;1;1;0;0" dur="12s" repeatCount="indefinite" keyTimes="0;0.05;0.22;0.25;1"/>
-    <animate attributeName="y" values="102;92;92;82;82" dur="12s" repeatCount="indefinite" keyTimes="0;0.05;0.22;0.25;1"/>
-  </text>
-
-  <text x="400" y="102" text-anchor="middle" dominant-baseline="middle"
-        font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
-        font-size="12" font-weight="600" fill="#88C0D0" letter-spacing="3" opacity="0">
-    DEVSECOPS SPECIALIST
-    <animate attributeName="opacity" values="0;0;1;1;0;0" dur="12s" repeatCount="indefinite" keyTimes="0;0.25;0.30;0.47;0.50;1"/>
-    <animate attributeName="y" values="102;102;92;92;82;82" dur="12s" repeatCount="indefinite" keyTimes="0;0.25;0.30;0.47;0.50;1"/>
-  </text>
-
-  <text x="400" y="102" text-anchor="middle" dominant-baseline="middle"
-        font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
-        font-size="12" font-weight="600" fill="#8FBCBB" letter-spacing="3" opacity="0">
-    OPEN SOURCE CONTRIBUTOR
-    <animate attributeName="opacity" values="0;0;1;1;0;0" dur="12s" repeatCount="indefinite" keyTimes="0;0.50;0.55;0.72;0.75;1"/>
-    <animate attributeName="y" values="102;102;92;92;82;82" dur="12s" repeatCount="indefinite" keyTimes="0;0.50;0.55;0.72;0.75;1"/>
-  </text>
-
-  <text x="400" y="102" text-anchor="middle" dominant-baseline="middle"
-        font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
-        font-size="12" font-weight="600" fill="#81A1C1" letter-spacing="3" opacity="0">
-    CREATIVE TECHNOLOGIST
-    <animate attributeName="opacity" values="0;0;1;1;0;0" dur="12s" repeatCount="indefinite" keyTimes="0;0.75;0.80;0.97;0.99;1"/>
-    <animate attributeName="y" values="102;102;92;92;82;82" dur="12s" repeatCount="indefinite" keyTimes="0;0.75;0.80;0.97;0.99;1"/>
-  </text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 276" width="1000" height="276" role="img" aria-labelledby="title desc">
+  <title id="title">Sandeep Karmata</title>
+  <desc id="desc">Cloud Security and DevSecOps, Gujarat, India. A point of light travels around a wireframe globe.</desc>
+  <defs>
+    <radialGradient id="sky" cx="81%" cy="50%" r="48%">
+      <stop stop-color="#292929"/><stop offset="1" stop-color="#0c0c0c"/>
+    </radialGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r=".85" fill="#999" opacity=".35"/>
+    </pattern>
+    <clipPath id="edge"><rect width="1000" height="276" rx="18"/></clipPath>
+    <style>
+      .orbit {animation: spin 16s linear infinite}
+      .meridians {animation: drift 8s ease-in-out infinite alternate}
+      @keyframes spin {to {transform:rotate(360deg)}}
+      @keyframes drift {from {transform:scaleX(.72)} to {transform:scaleX(1)}}
+      @media (prefers-reduced-motion:reduce) {.orbit,.meridians {animation:none}}
+    </style>
+  </defs>
+  <g clip-path="url(#edge)">
+    <rect width="1000" height="276" fill="url(#sky)"/>
+    <rect x="612" width="388" height="276" fill="url(#grid)"/>
+    <g transform="translate(814 138) rotate(-24)" fill="none" stroke="#a3a3a3">
+      <circle r="92" fill="#121212" stroke="#eee"/>
+      <g stroke-width="1.1" opacity=".8">
+        <g class="meridians">
+          <ellipse rx="23" ry="92"/><ellipse rx="46" ry="92"/>
+          <ellipse rx="66" ry="92"/><ellipse rx="82" ry="92"/>
+        </g>
+        <path d="M0 -92V92M-92 0H92M-89 -23Q0 4 89 -23M-80 -46Q0 -20 80 -46M-60 -70Q0 -48 60 -70M-89 23Q0 50 89 23M-80 46Q0 72 80 46M-60 70Q0 92 60 70"/>
+      </g>
+      <circle r="116" stroke="#777" stroke-dasharray="2 6"/>
+      <g class="orbit" stroke="white">
+        <path d="M0 -116A116 116 0 0 1 116 0" stroke-width="1.5"/>
+        <circle cx="116" r="11" opacity=".35"/><circle cx="116" r="5" fill="white"/>
+      </g>
+      <path d="M-161 0a161 29 0 1 0 322 0M-161 0q0 -14 72 -24M161 0q0 -14 -72 -24" stroke="white" stroke-width="1.6"/>
+    </g>
+    <g fill="#fafafa">
+      <path d="M48 53h34" stroke="white" stroke-width="2"/>
+      <text x="97" y="59" font-family="monospace" font-size="16" letter-spacing="3">GUJARAT, INDIA</text>
+      <text x="44" y="155" font-family="Arial, Helvetica, sans-serif" font-size="68" font-weight="bold" letter-spacing="-3">Sandeep Karmata</text>
+      <text x="48" y="219" font-family="monospace" font-size="23" letter-spacing="2" fill="#c6c6c6">CLOUD SECURITY / DEVSECOPS</text>
+    </g>
+  </g>
 </svg>
