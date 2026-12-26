@@ -9,55 +9,48 @@
   <a href="mailto:sandeep.karmata.dev@gmail.com">Email</a>
 </p>
 
-## 👋 Hey, I’m Sandeep
+### 🚀 About Me
 
-I study **Cyber Security at Parul University**. At school, I mentored younger musicians. In my first year of engineering, I led a team of security interns. Both taught me to listen before taking the lead.
+I’m **Sandeep Karmata**, a **Cybersecurity Engineer and Creative Technologist** from Gujarat, India. I enjoy testing web applications, automating security checks and exploring how teams build and secure cloud infrastructure on AWS.
 
-<img src="./highlights.svg" width="100%" alt="Top 3% globally on TryHackMe · 110+ security labs · 7 years in the NCC · 10+ musical instruments">
+- 🎓 **Education** · B.Tech in Computer Science Engineering (Cyber Security) at Parul University
+- 🛡️ **Hands-on learning** · Top 3% globally on [TryHackMe](https://tryhackme.com/p/Sandeep.karmata) with 110+ security labs completed
+- 🌱 **Currently exploring** · Infrastructure as code, container security and AI-assisted automation
 
-**Right now** I’m exploring how a single AWS permission can change what an application is able to reach.
+---
 
-<details>
-<summary>🛡️ &nbsp; <strong>Security</strong> &nbsp; · &nbsp; What happens between a commit and the cloud?</summary>
+### 💻 Technical Expertise
 
-I started with web application testing. After enough time finding issues in running apps, I wanted to know how many I could catch earlier.
+| 🛡️ Cybersecurity | ☁️ Cloud & DevSecOps | 🧰 Languages & Tools |
+| --- | --- | --- |
+| Web application testing | AWS IAM, EC2, S3 & VPC | Python, C++ & Bash |
+| Vulnerability assessment | CI/CD security | Linux, Git & Docker |
+| Threat detection | Static & dynamic testing | SonarQube & OWASP ZAP |
+| Security reporting | Secret scanning | TruffleHog & DefectDojo |
 
-I use **SonarQube** for source code, **TruffleHog** for secrets and **OWASP ZAP** for running applications. On AWS, I’m learning how IAM policies and VPC networking work together. Next up is Terraform.
+### 💼 Experience & Community
 
-</details>
+**Infotact Solutions** · Cyber Security Intern & Team Lead<br>
+I assessed web applications, documented security findings and led a cross-functional team of interns during my first year of engineering.
 
-<details>
-<summary>🌏 &nbsp; <strong>Community</strong> &nbsp; · &nbsp; How did designing posters turn into organising events?</summary>
+**Vadodara Databricks User Group** · Co-Organiser<br>
+I designed the group’s visual identity and now help organise events for students, data engineers and AI practitioners.
 
-I started out shaping the visual identity of the **Vadodara Databricks User Group**. Now, as a co-organiser, I help decide what we’ll talk about and who to bring into the room.
+**AWS Student Builder Group at Parul University** · Promotion & Marketing Lead<br>
+I led event promotions and co-organised AWS Student Community Day. I also volunteered at AWS Community Day Vadodara.
 
-At Parul University, I led promotions for the **AWS Student Builder Group** and co-organised AWS Student Community Day. I also volunteered at AWS Community Day Vadodara.
+**GirlScript Summer of Code 2026** · Open Source Contributor<br>
+I participated in the Open Source and AI / Agents tracks.
 
-</details>
+### 🎨 Beyond Engineering
 
-<details>
-<summary>💻 &nbsp; <strong>Experience</strong> &nbsp; · &nbsp; What did I learn leading a team in my first year?</summary>
+I compose original music, design visual identities and edit videos. Photography is another way I tell stories, from candid portraits to live events. At DPS Jamnagar MUN 2024, I received **Best Photographer** and **Best Campus Ambassador**.
 
-At **Infotact Solutions**, I worked as a Cyber Security Intern and Team Lead. Writing security reports taught me to ask, *Could a teammate pick this up tomorrow and know what to fix?*
+[Explore my creative work ↗](https://sandeepkarmata.vercel.app/#beyond)
 
-I also participated in the Open Source and AI / Agents tracks of **GirlScript Summer of Code 2026**.
+---
 
-</details>
-
-<details>
-<summary>🎵 &nbsp; <strong>Off screen</strong> &nbsp; · &nbsp; What do a trumpet, a tabla and a camera have in common?</summary>
-
-Timing. I love finding the right moment to come in, leave a pause or press the shutter.
-
-At **Sainik School Balachadi**, I mentored younger musicians and held leadership appointments for five consecutive years. Today I compose music, photograph people and places, design event identities and edit films.
-
-At DPS Jamnagar MUN 2024, I received **Best Photographer** and **Best Campus Ambassador**.
-
-[See my designs and creative work ↗](https://sandeepkarmata.vercel.app/#beyond)
-
-</details>
-
-## 🐍 Contribution activity
+### 🐍 Contribution Activity
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sandeepkarmata/Sandeepkarmata/output/github-snake-dark.svg">
