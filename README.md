@@ -1,4 +1,4 @@
-<a href="https://sandeepkarmata.vercel.app/"><img src="./hero.svg" width="100%" alt="Sandeep Karmata — Cyber Security Engineer, cloud security enthusiast, community organiser, music composer and graphic designer"></a>
+<a href="https://sandeepkarmata.vercel.app/"><img src="./hero.svg" width="100%" alt="Sandeep Karmata — Cybersecurity, cloud security, DevSecOps and open source"></a>
 
 <p align="center">
   <a href="https://sandeepkarmata.vercel.app/"><strong>🌐 Portfolio</strong></a> &nbsp; · &nbsp;
@@ -11,7 +11,7 @@
 
 ### 🚀 About Me
 
-I’m **Sandeep Karmata**, a **Cybersecurity Engineer and Creative Technologist** from Gujarat, India. I enjoy testing web applications, automating security checks and exploring how teams build and secure cloud infrastructure on AWS.
+I’m **Sandeep Karmata**, a **Cybersecurity Engineer** from Gujarat, India. I work with Python, C++ and Bash. My focus is on testing web applications, automating security checks in CI/CD pipelines and securing cloud infrastructure on AWS.
 
 - 🎓 **Education** · B.Tech in Computer Science Engineering (Cyber Security) at Parul University
 - 🛡️ **Hands-on learning** · Top 3% globally on [TryHackMe](https://tryhackme.com/p/Sandeep.karmata) with 110+ security labs completed
@@ -28,25 +28,11 @@ I’m **Sandeep Karmata**, a **Cybersecurity Engineer and Creative Technologist*
 | Threat detection | Static & dynamic testing | SonarQube & OWASP ZAP |
 | Security reporting | Secret scanning | TruffleHog & DefectDojo |
 
-### 💼 Experience & Community
+### 🧑‍💻 Open Source
 
-**Infotact Solutions** · Cyber Security Intern & Team Lead<br>
-I assessed web applications, documented security findings and led a cross-functional team of interns during my first year of engineering.
+I participated in the **Open Source** and **AI / Agents** tracks of **GirlScript Summer of Code 2026**. I’m interested in contributing to developer tools that catch security issues early in the development process.
 
-**Vadodara Databricks User Group** · Co-Organiser<br>
-I designed the group’s visual identity and now help organise events for students, data engineers and AI practitioners.
-
-**AWS Student Builder Group at Parul University** · Promotion & Marketing Lead<br>
-I led event promotions and co-organised AWS Student Community Day. I also volunteered at AWS Community Day Vadodara.
-
-**GirlScript Summer of Code 2026** · Open Source Contributor<br>
-I participated in the Open Source and AI / Agents tracks.
-
-### 🎨 Beyond Engineering
-
-I compose original music, design visual identities and edit videos. Photography is another way I tell stories, from candid portraits to live events. At DPS Jamnagar MUN 2024, I received **Best Photographer** and **Best Campus Ambassador**.
-
-[Explore my creative work ↗](https://sandeepkarmata.vercel.app/#beyond)
+[Browse my repositories ↗](https://github.com/sandeepkarmata?tab=repositories)
 
 ---
 
@@ -61,6 +47,6 @@ I compose original music, design visual identities and edit videos. Photography 
 
 <p align="center">
   <strong>Let’s connect</strong><br>
-  I’m open to engineering opportunities, community events and creative collaborations.<br>
+  I’m open to software engineering opportunities and open-source collaborations.<br>
   <a href="mailto:sandeep.karmata.dev@gmail.com">sandeep.karmata.dev@gmail.com</a>
 </p>
