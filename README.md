@@ -1,7 +1,7 @@
-<a href="https://sandeepkarmata.vercel.app/"><img src="./hero.svg" width="100%" alt="Sandeep Karmata — Cybersecurity, cloud security, DevSecOps and open source"></a>
+<a href="https://www.sandeepkarmata.me/"><img src="./hero.svg" width="100%" alt="Sandeep Karmata — Cybersecurity, cloud security, DevSecOps and open source"></a>
 
 <p align="center">
-  <a href="https://sandeepkarmata.vercel.app/"><strong>🌐 Portfolio</strong></a> &nbsp; · &nbsp;
+  <a href="https://www.sandeepkarmata.me/"><strong>🌐 Portfolio</strong></a> &nbsp; · &nbsp;
   <a href="https://www.linkedin.com/in/sandeepkarmata/">LinkedIn</a> &nbsp; · &nbsp;
   <a href="https://tryhackme.com/p/Sandeep.karmata">TryHackMe</a> &nbsp; · &nbsp;
   <a href="https://builder.aws.com/community/@sandeepkarmata">AWS Builder Centre</a> &nbsp; · &nbsp;
